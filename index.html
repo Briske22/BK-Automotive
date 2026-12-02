@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BK Automotive — Studio de Limpeza Automotiva em Marechal Floriano. Lavagem detalhada, polimento e cuidados profissionais para seu veículo.">
+  <meta name="theme-color" content="#071321">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>BK Automotive | Studio de Limpeza Automotiva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="topo">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="BK Automotive - início">
+        <span class="brand-mark">BK<span>.</span></span>
+        <span class="brand-copy"><strong>AUTOMOTIVE</strong><small>STUDIO DE LIMPEZA AUTOMOTIVA</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#galeria">Galeria</a>
+        <a class="nav-cta" href="#contato">Solicitar orçamento <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span></span> MARECHAL FLORIANO · ES</p>
+        <h1>SEU CARRO.<br><em>NOSSO CUIDADO.</em></h1>
+        <p class="hero-text">Mais que uma lavagem: atenção aos detalhes, produtos profissionais e cuidado em cada etapa.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#servicos">Conheça os serviços <span>↗</span></a>
+          <a class="button button-ghost" href="#sobre">Conheça a BK</a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> Cuidando do seu carro como se fosse nosso.</div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 04</div>
+    </section>
+
+    <section class="trust-strip" aria-label="Diferenciais">
+      <div class="container trust-grid">
+        <div><strong>01</strong><span>Cuidado em cada detalhe</span></div>
+        <div><strong>02</strong><span>Produtos Vonixx</span></div>
+        <div><strong>03</strong><span>Atendimento próximo</span></div>
+        <div><strong>04</strong><span>Qualidade e dedicação</span></div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="servicos">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark"><span></span> O QUE FAZEMOS</p>
+            <h2>CUIDADO QUE<br><em>FAZ A DIFERENÇA.</em></h2>
+          </div>
+          <p class="section-intro">Encontre o serviço ideal para o seu veículo. Pesquise pelo nome ou filtre por categoria.</p>
+        </div>
+
+        <div class="catalog-tools">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="serviceSearch" type="search" placeholder="Buscar serviço..." aria-label="Buscar serviço">
+          </label>
+          <div class="filter-list" role="group" aria-label="Filtrar serviços por categoria">
+            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn" data-filter="lavagem">Lavagem</button>
+            <button class="filter-btn" data-filter="protecao">Proteção</button>
+            <button class="filter-btn" data-filter="estetica">Estética</button>
+          </div>
+        </div>
+
+        <div class="service-grid" id="serviceGrid" aria-live="polite">
+          <article class="service-card" data-category="lavagem" data-name="lavagem detalhada completa">
+            <div class="service-number">01</div><div class="service-icon">✦</div>
+            <p class="card-kicker">LIMPEZA</p><h3>Lavagem detalhada</h3>
+            <p>Limpeza cuidadosa das áreas internas e externas, com atenção aos acabamentos do veículo.</p>
+            <a class="text-link quote-link" data-service="Lavagem detalhada" href="#contato">Consultar serviço <span>↗</span></a>
+          </article>
+          <article class="service-card" data-category="protecao" data-name="enceramento proteção pintura">
+            <div class="service-number">02</div><div class="service-icon">◇</div>
+            <p class="card-kicker">PROTEÇÃO</p><h3>Enceramento</h3>
+            <p>Aplicação de cera para realçar o brilho e oferecer uma camada de proteção à pintura.</p>
+            <a class="text-link quote-link" data-service="Enceramento" href="#contato">Consultar serviço <span>↗</span></a>
+          </article>
+          <article class="service-card" data-category="protecao" data-name="selante v80 proteção pintura">
+            <div class="service-number">03</div><div class="service-icon">◈</div>
+            <p class="card-kicker">PROTEÇÃO</p><h3>Selante V80</h3>
+            <p>Tratamento de proteção para a pintura, realizado conforme a condição e necessidade do veículo.</p>
+            <a class="text-link quote-link" data-service="Selante V80" href="#contato">Consultar serviço <span>↗</span></a>
+          </article>
+          <article class="service-card" data-category="estetica" data-name="polimento automotivo express comercial técnico">
+            <div class="service-number">04</div><div class="service-icon">✧</div>
+            <p class="card-kicker">ESTÉTICA</p><h3>Polimento</h3>
+            <p>Opções Express, Comercial e Técnico. A indicação depende da avaliação da pintura.</p>
+            <a class="text-link quote-link" data-service="Polimento" href="#contato">Consultar serviço <span>↗</span></a>
+          </article>
+          <article class="service-card" data-category="estetica" data-name="higienização estofados bancos tecido">
+            <div class="service-number">05</div><div class="service-icon">▦</div>
+            <p class="card-kicker">INTERIOR</p><h3>Higienização de estofados</h3>
+            <p>Processo de limpeza para bancos e revestimentos, de acordo com o material e estado de conservação.</p>
+            <a class="text-link quote-link" data-service="Higienização de estofados" href="#contato">Consultar serviço <span>↗</span></a>
+          </article>
+          <article class="service-card" data-category="estetica" data-name="higienização hidratação couro">
+            <div class="service-number">06</div><div class="service-icon">⌁</div>
+            <p class="card-kicker">INTERIOR</p><h3>Cuidados com couro</h3>
+            <p>Limpeza e hidratação para ajudar a conservar a aparência e o toque do revestimento.</p>
+            <a class="text-link quote-link" data-service="Cuidados com couro" href="#contato">Consultar serviço <span>↗</span></a>
+          </article>
+          <article class="service-card" data-category="estetica" data-name="restauração revitalização plásticos">
+            <div class="service-number">07</div><div class="service-icon">◉</div>
+            <p class="card-kicker">ACABAMENTO</p><h3>Restauração de plásticos</h3>
+            <p>Revitalização de peças plásticas externas para recuperar a aparência e uniformidade.</p>
+            <a class="text-link quote-link" data-service="Restauração de plásticos" href="#contato">Consultar serviço <span>↗</span></a>
+          </article>
+          <article class="service-card" data-category="estetica" data-name="limpeza lavagem motor">
+            <div class="service-number">08</div><div class="service-icon">⚙</div>
+            <p class="card-kicker">DETALHAMENTO</p><h3>Limpeza de motor</h3>
+            <p>Limpeza cuidadosa do compartimento do motor, respeitando os componentes e procedimentos adequados.</p>
+            <a class="text-link quote-link" data-service="Limpeza de motor" href="#contato">Consultar serviço <span>↗</span></a>
+          </article>
+        </div>
+        <p class="empty-state" id="emptyState" hidden>Nenhum serviço encontrado. Tente outro termo ou categoria.</p>
+        <p class="catalog-disclaimer">Os serviços e valores são definidos conforme o porte, as condições e as necessidades de cada veículo. Consulte a equipe para uma avaliação.</p>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <div class="container feature-layout">
+        <div class="feature-copy">
+          <p class="eyebrow"><span></span> NOSSO PADRÃO</p>
+          <h2>DETALHE NÃO É<br><em>EXTRA. É ESSENCIAL.</em></h2>
+          <p>Na BK Automotive, cada etapa tem seu propósito. Trabalhamos com produtos Vonixx e buscamos entregar um serviço cuidadoso, transparente e feito com dedicação.</p>
+          <a class="button button-primary" href="#contato">Fale com a equipe <span>↗</span></a>
+        </div>
+        <div class="feature-stat">
+          <div class="stat-ring"><span>BK</span><small>AUTOMOTIVE</small></div>
+          <p>PROFISSIONAIS CERTIFICADOS<br><strong>PARCEIROS VONIXX</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="sobre">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-photo"></div>
+          <div class="about-caption"><strong>BK AUTOMOTIVE</strong><span>MARECHAL FLORIANO · ES</span></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow dark"><span></span> QUEM SOMOS</p>
+          <h2>UM SONHO QUE<br><em>VIROU NOSSO.</em></h2>
+          <p>A BK Automotive nasceu da paixão por carros e do desejo de oferecer um cuidado automotivo feito com capricho. O que começou como um sonho se transformou em um projeto construído em família, com dedicação, aprendizado e evolução constante.</p>
+          <p>Nosso compromisso é tratar cada veículo com respeito, atenção e responsabilidade — porque sabemos que ele faz parte da rotina e das conquistas de quem confia em nosso trabalho.</p>
+          <div class="signature">Cuidando do seu carro como se fosse nosso.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="galeria">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark"><span></span> NOSSO TRABALHO</p><h2>CAPRICHO EM<br><em>CADA DETALHE.</em></h2></div>
+          <p class="section-intro">Cada veículo tem suas particularidades. O resultado começa com uma avaliação cuidadosa e termina com atenção aos detalhes.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-large"><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1200&q=85" alt="Profissional realizando detalhamento na pintura de um automóvel" loading="lazy"><span>DETALHAMENTO</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=900&q=85" alt="Automóvel com pintura limpa e brilhante" loading="lazy"><span>ACABAMENTO</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1605164599901-4f6a4c7c1d3f?auto=format&fit=crop&w=900&q=85" alt="Interior de automóvel bem cuidado" loading="lazy"><span>CUIDADO INTERNO</span></div>
+        </div>
+        <p class="gallery-note">Imagens ilustrativas. Substitua por fotografias reais dos serviços realizados pela BK Automotive.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contato">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow"><span></span> VAMOS CONVERSAR</p>
+          <h2>SEU CARRO<br><em>MERECE ESSE CUIDADO.</em></h2>
+          <p>Conte para nós qual serviço você procura. Nossa equipe poderá orientar você e preparar um orçamento.</p>
+          <div class="contact-details">
+            <div><small>LOCALIZAÇÃO</small><strong>Marechal Floriano — ES</strong></div>
+            <div><small>INSTAGRAM</small><strong>@bkautomotiveofc</strong></div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Solicite um orçamento</h3>
+          <label for="clientName">Seu nome</label>
+          <input id="clientName" name="name" type="text" placeholder="Como podemos chamar você?" required minlength="2">
+          <small class="field-error" id="nameError"></small>
+          <label for="clientService">Serviço de interesse</label>
+          <select id="clientService" name="service" required>
+            <option value="">Selecione um serviço</option>
+            <option>Lavagem detalhada</option><option>Enceramento</option><option>Selante V80</option>
+            <option>Polimento</option><option>Higienização de estofados</option><option>Cuidados com couro</option>
+            <option>Restauração de plásticos</option><option>Limpeza de motor</option><option>Outro / Quero orientação</option>
+          </select>
+          <small class="field-error" id="serviceError"></small>
+          <label for="clientMessage">Mensagem (opcional)</label>
+          <textarea id="clientMessage" name="message" rows="3" placeholder="Conte um pouco sobre seu veículo..."></textarea>
+          <button class="button button-primary form-submit" type="submit">Enviar pelo WhatsApp <span>↗</span></button>
+          <p class="form-feedback" id="formFeedback" role="status"></p>
+          <small class="form-hint">O envio abrirá uma conversa no WhatsApp para você revisar a mensagem.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#inicio"><span class="brand-mark">BK<span>.</span></span><span class="brand-copy"><strong>AUTOMOTIVE</strong><small>STUDIO DE LIMPEZA AUTOMOTIVA</small></span></a>
+      <p>Cuidando do seu carro como se fosse nosso.</p>
+      <a href="https://www.instagram.com/bkautomotiveofc/" target="_blank" rel="noopener noreferrer">@bkautomotiveofc ↗</a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> BK Automotive. Todos os direitos reservados.</span><a href="#topo">Voltar ao topo ↑</a></div>
+  </footer>
+
+  <a class="floating-contact" href="#contato" aria-label="Solicitar orçamento">↗</a>
+  <script src="script.js"></script>
+</body>
+</html>

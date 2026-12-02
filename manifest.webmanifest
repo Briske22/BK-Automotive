@@ -1,0 +1,9 @@
+{
+  "name": "BK Automotive — Studio de Limpeza Automotiva",
+  "short_name": "BK Automotive",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071321",
+  "theme_color": "#071321",
+  "description": "Serviços de estética e limpeza automotiva da BK Automotive."
+}
